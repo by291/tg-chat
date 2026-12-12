@@ -184,7 +184,7 @@ jobs:
           pnpm --dir web install --frozen-lockfile
           pnpm --dir web exec playwright install --with-deps chromium
       - name: Expose the GitHub Actions cache to BuildKit
-        uses: crazy-max/ghaction-github-runtime@v4.0.0
+        uses: crazy-max/ghaction-github-runtime@v4.1.0
       - name: Verify the integrated runtime and persistent storage
         env:
           BUILDX_BUILDER: ${{ steps.buildx.outputs.name }}
